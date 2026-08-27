@@ -84,5 +84,3 @@ Check your Git installation by running:
 git --version
 
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/drewsElearning/DemoRepo082726/main/images/logo-03.cc5e5332.png" alt="GH-900 Demo
