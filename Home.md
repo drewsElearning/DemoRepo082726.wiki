@@ -1,8 +1,5 @@
 # GH-900: GitHub Foundations
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/drewsElearning/DemoRepo082726/main/images/logo-03.cc5e5332.png" alt="GH-900 Demo
-
 Welcome to the **GH-900 GitHub Foundations Demo Repository Wiki**.
 
 This repository provides a practical learning environment for exploring the foundational features, workflows, and collaboration capabilities of GitHub. Throughout the course, you will use this repository to review demonstrations, complete activities, practice GitHub workflows, and explore the features discussed in the Microsoft Learn curriculum.
@@ -85,3 +82,7 @@ Check your Git installation by running:
 
 ```bash
 git --version
+
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/drewsElearning/DemoRepo082726/main/images/logo-03.cc5e5332.png" alt="GH-900 Demo
